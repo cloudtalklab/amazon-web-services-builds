@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars and edit. terraform.tfvars is git-ignored.
+name               = "agent-baseline"
+region             = "us-east-1"
+model_id           = "amazon.nova-lite-v1:0"
+approver_email     = "you@example.com"
+monthly_budget_usd = 20

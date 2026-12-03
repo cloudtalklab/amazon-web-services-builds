@@ -1,0 +1,30 @@
+# Terraform state and caches can hold secrets. Never commit them.
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+.terraform/
+*.tfplan
+tfplan
+*.tfvars
+*.tfvars.json
+build-artifacts/
+# Keep .terraform.lock.hcl in git.
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local env files and credentials
+.env
+.env.*
+*.pem
+*.key
+local.settings.json
+
+# Large media stays out of git
+*.mp4
+*.mp3
+*.wav
+*.mov

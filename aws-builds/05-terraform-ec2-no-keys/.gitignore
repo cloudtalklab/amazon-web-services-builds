@@ -1,0 +1,17 @@
+# Local state can contain sensitive data. Never commit it.
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Provider plugins and module cache
+.terraform/
+
+# Plan files and variable files that may hold secrets
+*.tfplan
+tfplan
+*.tfvars
+*.tfvars.json
+
+# Keep the lock file in git so everyone uses the same provider versions:
+# .terraform.lock.hcl is intentionally NOT ignored.
